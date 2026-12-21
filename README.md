@@ -1,29 +1,29 @@
-# Enjambre de drones para monitorear incendios forestales
+# Drone swarm for wildfire monitoring
 
-*Drone swarm with distributed sensing for wildfire monitoring. Funded by IEEE AESS (2023–2026).*
+*Distributed sensing with drones. Funded by IEEE AESS (2023–2026).*
 
-Los incendios forestales en zonas andinas son difíciles de detectar a tiempo. Este sistema cubre grandes áreas con drones equipados con sensores, que envían datos a una estación base y permiten vigilar zonas de riesgo sin exponer a personas.
+Wildfires in the Andes are hard to detect in time. This system covers large areas with sensor-equipped drones that send data to a base station, so risk areas can be watched without exposing people.
 
-## Cómo funciona
+## How it works
 
 ```mermaid
 flowchart LR
-  A[Drones con sensores] -->|enlace inalámbrico| B[Estación base]
-  B --> C[Visualización]
-  B --> D[Alertas en tiempo real]
+  A[Drones with sensors] -->|wireless link| B[Base station]
+  B --> C[Display]
+  B --> D[Real-time alerts]
 ```
 
-## Mi rol
+## My role
 
-Director de proyecto y jefe de diseño en la Rama Estudiantil IEEE AESS UNSAAC: arquitectura del sistema, integración, pruebas de campo, presupuesto, cronograma y coordinación del equipo.
+Project director and chief designer at the IEEE AESS UNSAAC student branch chapter: system architecture, integration, field tests, budget, schedule and team coordination.
 
-## Resultados
+## Results
 
-- Proyecto ganador de la Distributed Sensing Technology and Education Initiative (DSTEI) de IEEE AESS, 2023.
-- Financiamiento renovado durante tres años consecutivos.
-- Sistema implementado y probado en campo.
-- Artículo como primer autor en *IEEE Aerospace and Electronic Systems Magazine*, 2025.
+- Winning project of the IEEE AESS Distributed Sensing Technology and Education Initiative (DSTEI), 2023.
+- Funding renewed for three consecutive years.
+- System built and field-tested.
+- First-author article in *IEEE Aerospace and Electronic Systems Magazine*, 2025.
 
-## Cómo citar
+## How to cite
 
 Quiñones, A., et al. (2025). Distributed Sensing Technology for AESS Student Branch Chapters. *IEEE Aerospace and Electronic Systems Magazine*. https://doi.org/10.1109/MAES.2025.3572676
